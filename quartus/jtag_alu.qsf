@@ -8,9 +8,8 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk
 set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/jtag_alu_top.sv
 set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/alu_core.sv
 set_global_assignment -name SDC_FILE ../rtl/jtag_alu.sdc
-set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/mul_csa16.sv
-set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/div_radix4.sv
-set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/mm_vector.sv
-set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/umul8.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/mul_stub.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/div_nonrest.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/mm_stub.sv
 
 set_global_assignment -name LAST_QUARTUS_VERSION "23.1std.0 Lite Edition"
