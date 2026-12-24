@@ -1,5 +1,5 @@
 Analysis & Synthesis report for jtag_alu
-Fri Dec 25 03:37:10 2026
+Fri Dec 25 04:06:48 2026
 Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
 
 
@@ -20,18 +20,12 @@ Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
  12. Multiplexer Restructuring Statistics (Restructuring Performed)
  13. Parameter Settings for User Entity Instance: sld_virtual_jtag:u_vjtag
  14. Port Connectivity Checks: "alu_core:u_core|mm_unit:u_mm"
- 15. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g2[3].u"
- 16. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[4].u"
- 17. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[3].u"
- 18. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[2].u"
- 19. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[1].u"
- 20. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[0].u"
- 21. Port Connectivity Checks: "sld_virtual_jtag:u_vjtag"
- 22. Virtual JTAG Settings
- 23. Post-Synthesis Netlist Statistics for Top Partition
- 24. Elapsed Time Per Partition
- 25. Analysis & Synthesis Messages
- 26. Analysis & Synthesis Suppressed Messages
+ 15. Port Connectivity Checks: "sld_virtual_jtag:u_vjtag"
+ 16. Virtual JTAG Settings
+ 17. Post-Synthesis Netlist Statistics for Top Partition
+ 18. Elapsed Time Per Partition
+ 19. Analysis & Synthesis Messages
+ 20. Analysis & Synthesis Suppressed Messages
 
 
 
@@ -58,15 +52,15 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                        ;
 +------------------------------------+------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Fri Dec 25 03:37:10 2026          ;
+; Analysis & Synthesis Status        ; Successful - Fri Dec 25 04:06:48 2026          ;
 ; Quartus Prime Version              ; 23.1std.0 Build 991 11/28/2023 SC Lite Edition ;
 ; Revision Name                      ; jtag_alu                                       ;
 ; Top-level Entity Name              ; jtag_alu_top                                   ;
 ; Family                             ; Cyclone IV E                                   ;
-; Total logic elements               ; 12,599                                         ;
-;     Total combinational functions  ; 10,517                                         ;
-;     Dedicated logic registers      ; 3,436                                          ;
-; Total registers                    ; 3436                                           ;
+; Total logic elements               ; 5,586                                          ;
+;     Total combinational functions  ; 3,504                                          ;
+;     Dedicated logic registers      ; 2,393                                          ;
+; Total registers                    ; 2393                                           ;
 ; Total pins                         ; 1                                              ;
 ; Total virtual pins                 ; 0                                              ;
 ; Total memory bits                  ; 0                                              ;
@@ -170,18 +164,19 @@ https://fpgasoftware.intel.com/eula.
 ; Number detected on machine ; 16          ;
 ; Maximum allowed            ; 10          ;
 ;                            ;             ;
-; Average used               ; 1.01        ;
+; Average used               ; 1.00        ;
 ; Maximum used               ; 10          ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
-;     Processor 2            ;   0.1%      ;
-;     Processor 3            ;   0.1%      ;
-;     Processor 4            ;   0.1%      ;
-;     Processor 5            ;   0.1%      ;
-;     Processor 6            ;   0.1%      ;
+;     Processor 2            ;   0.0%      ;
+;     Processor 3            ;   0.0%      ;
+;     Processor 4            ;   0.0%      ;
+;     Processor 5            ;   0.0%      ;
+;     Processor 6            ;   0.0%      ;
 ;     Processor 7            ;   0.0%      ;
-;     Processors 8-10        ;   0.0%      ;
+;     Processor 8            ;   0.0%      ;
+;     Processors 9-10        ;   0.0%      ;
 +----------------------------+-------------+
 
 
@@ -192,8 +187,8 @@ https://fpgasoftware.intel.com/eula.
 +--------------------------------------------------------------------+-----------------+----------------------------------------------+----------------------------------------------------------------------------------------+-------------+
 ; ../rtl/jtag_alu_top.sv                                             ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/jtag_alu_top.sv                                                        ;             ;
 ; ../rtl/alu_core.sv                                                 ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/alu_core.sv                                                            ;             ;
-; ../rtl/mul_csa16.sv                                                ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mul_csa16.sv                                                           ;             ;
-; ../rtl/div_radix4.sv                                               ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/div_radix4.sv                                                          ;             ;
+; ../rtl/mul_stub.sv                                                 ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mul_stub.sv                                                            ;             ;
+; ../rtl/div_stub.sv                                                 ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/div_stub.sv                                                            ;             ;
 ; ../rtl/mm_vector.sv                                                ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mm_vector.sv                                                           ;             ;
 ; ../rtl/umul8.sv                                                    ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/umul8.sv                                                               ;             ;
 ; sld_virtual_jtag.v                                                 ; yes             ; Megafunction                                 ; e:/quartus_23/quartus/libraries/megafunctions/sld_virtual_jtag.v                       ;             ;
@@ -210,7 +205,6 @@ https://fpgasoftware.intel.com/eula.
 ; sld_jtag_hub.vhd                                                   ; yes             ; Encrypted Megafunction                       ; e:/quartus_23/quartus/libraries/megafunctions/sld_jtag_hub.vhd                         ;             ;
 ; sld_rom_sr.vhd                                                     ; yes             ; Encrypted Megafunction                       ; e:/quartus_23/quartus/libraries/megafunctions/sld_rom_sr.vhd                           ;             ;
 ; ../rtl/mul_shiftadd.sv                                             ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mul_shiftadd.sv                                                        ;             ;
-; ../rtl/div_stub.sv                                                 ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/div_stub.sv                                                            ;             ;
 ; ../rtl/mm_stub.sv                                                  ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mm_stub.sv                                                             ;             ;
 +--------------------------------------------------------------------+-----------------+----------------------------------------------+----------------------------------------------------------------------------------------+-------------+
 
@@ -220,20 +214,20 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------+-----------+
 ; Resource                                    ; Usage     ;
 +---------------------------------------------+-----------+
-; Estimated Total logic elements              ; 12,599    ;
+; Estimated Total logic elements              ; 5,586     ;
 ;                                             ;           ;
-; Total combinational functions               ; 10517     ;
+; Total combinational functions               ; 3504      ;
 ; Logic element usage by number of LUT inputs ;           ;
-;     -- 4 input functions                    ; 5982      ;
-;     -- 3 input functions                    ; 2522      ;
-;     -- <=2 input functions                  ; 2013      ;
+;     -- 4 input functions                    ; 1720      ;
+;     -- 3 input functions                    ; 1177      ;
+;     -- <=2 input functions                  ; 607       ;
 ;                                             ;           ;
 ; Logic elements by mode                      ;           ;
-;     -- normal mode                          ; 9530      ;
-;     -- arithmetic mode                      ; 987       ;
+;     -- normal mode                          ; 2933      ;
+;     -- arithmetic mode                      ; 571       ;
 ;                                             ;           ;
-; Total registers                             ; 3436      ;
-;     -- Dedicated logic registers            ; 3436      ;
+; Total registers                             ; 2393      ;
+;     -- Dedicated logic registers            ; 2393      ;
 ;     -- I/O registers                        ; 0         ;
 ;                                             ;           ;
 ; I/O pins                                    ; 1         ;
@@ -241,9 +235,9 @@ https://fpgasoftware.intel.com/eula.
 ; Embedded Multiplier 9-bit elements          ; 0         ;
 ;                                             ;           ;
 ; Maximum fan-out node                        ; clk~input ;
-; Maximum fan-out                             ; 3214      ;
-; Total fan-out                               ; 47035     ;
-; Average fan-out                             ; 3.37      ;
+; Maximum fan-out                             ; 2171      ;
+; Total fan-out                               ; 18909     ;
+; Average fan-out                             ; 3.20      ;
 +---------------------------------------------+-----------+
 
 
@@ -252,10 +246,9 @@ https://fpgasoftware.intel.com/eula.
 +-----------------------------------------------------------------------------------------------------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------+
 ; Compilation Hierarchy Node                                                                                                              ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                                                                                                                                                                                                                                                      ; Entity Name                       ; Library Name ;
 +-----------------------------------------------------------------------------------------------------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------+
-; |jtag_alu_top                                                                                                                           ; 10517 (530)         ; 3436 (139)                ; 0           ; 0            ; 0       ; 0         ; 1    ; 0            ; |jtag_alu_top                                                                                                                                                                                                                                                                                                                                            ; jtag_alu_top                      ; work         ;
-;    |alu_core:u_core|                                                                                                                    ; 9866 (453)          ; 3211 (581)                ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core                                                                                                                                                                                                                                                                                                                            ; alu_core                          ; work         ;
-;       |div_unit:u_div|                                                                                                                  ; 821 (821)           ; 396 (396)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|div_unit:u_div                                                                                                                                                                                                                                                                                                             ; div_unit                          ; work         ;
-;       |mm_unit:u_mm|                                                                                                                    ; 2976 (2080)         ; 1844 (1844)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm                                                                                                                                                                                                                                                                                                               ; mm_unit                           ; work         ;
+; |jtag_alu_top                                                                                                                           ; 3504 (358)          ; 2393 (139)                ; 0           ; 0            ; 0       ; 0         ; 1    ; 0            ; |jtag_alu_top                                                                                                                                                                                                                                                                                                                                            ; jtag_alu_top                      ; work         ;
+;    |alu_core:u_core|                                                                                                                    ; 3025 (45)           ; 2168 (324)                ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core                                                                                                                                                                                                                                                                                                                            ; alu_core                          ; work         ;
+;       |mm_unit:u_mm|                                                                                                                    ; 2980 (2084)         ; 1844 (1844)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm                                                                                                                                                                                                                                                                                                               ; mm_unit                           ; work         ;
 ;          |umul8:g_vec[0].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[0].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
 ;          |umul8:g_vec[1].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[1].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
 ;          |umul8:g_vec[2].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[2].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
@@ -263,22 +256,6 @@ https://fpgasoftware.intel.com/eula.
 ;          |umul8:g_vec[4].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[4].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
 ;          |umul8:g_vec[5].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[5].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
 ;          |umul8:g_vec[6].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[6].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
-;       |mul_unit:u_mul|                                                                                                                  ; 5616 (1740)         ; 390 (390)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul                                                                                                                                                                                                                                                                                                             ; mul_unit                          ; work         ;
-;          |csa144:g1[0].u|                                                                                                               ; 255 (255)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[0].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g1[1].u|                                                                                                               ; 255 (255)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[1].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g1[2].u|                                                                                                               ; 254 (254)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[2].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g1[3].u|                                                                                                               ; 255 (255)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[3].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g1[4].u|                                                                                                               ; 256 (256)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[4].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g2[0].u|                                                                                                               ; 255 (255)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g2[0].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g2[1].u|                                                                                                               ; 256 (256)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g2[1].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g2[2].u|                                                                                                               ; 254 (254)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g2[2].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g2[3].u|                                                                                                               ; 243 (243)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g2[3].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g3[0].u|                                                                                                               ; 256 (256)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g3[0].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g3[1].u|                                                                                                               ; 256 (256)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g3[1].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g4[0].u|                                                                                                               ; 259 (259)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g4[0].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g4[1].u|                                                                                                               ; 265 (265)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g4[1].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:u5|                                                                                                                    ; 272 (272)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:u5                                                                                                                                                                                                                                                                                                   ; csa144                            ; work         ;
-;          |csa144:u6|                                                                                                                    ; 285 (285)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:u6                                                                                                                                                                                                                                                                                                   ; csa144                            ; work         ;
 ;    |sld_hub:auto_hub|                                                                                                                   ; 120 (1)             ; 86 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|sld_hub:auto_hub                                                                                                                                                                                                                                                                                                                           ; sld_hub                           ; altera_sld   ;
 ;       |alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric| ; 119 (0)             ; 86 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric                                                                                                                                                                                           ; alt_sld_fab_with_jtag_input       ; altera_sld   ;
 ;          |alt_sld_fab:instrumentation_fabric|                                                                                           ; 119 (0)             ; 86 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric                                                                                                                                                        ; alt_sld_fab                       ; alt_sld_fab  ;
@@ -311,6 +288,9 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +-----------------------------------------+----------------------------------------+
 ; Register name                           ; Reason for Removal                     ;
 +-----------------------------------------+----------------------------------------+
+; alu_core:u_core|result[1..255]          ; Merged with alu_core:u_core|result[0]  ;
+; alu_core:u_core|result[0]               ; Stuck at GND due to stuck port data_in ;
+; alu_core:u_core|div0_r                  ; Stuck at GND due to stuck port data_in ;
 ; alu_core:u_core|mm_unit:u_mm|cm~31      ; Stuck at GND due to stuck port data_in ;
 ; alu_core:u_core|mm_unit:u_mm|cm~95      ; Stuck at GND due to stuck port data_in ;
 ; alu_core:u_core|mm_unit:u_mm|cm~159     ; Stuck at GND due to stuck port data_in ;
@@ -948,7 +928,7 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; alu_core:u_core|mm_unit:u_mm|cm~1399    ; Stuck at GND due to stuck port data_in ;
 ; alu_core:u_core|mm_unit:u_mm|cm~1463    ; Stuck at GND due to stuck port data_in ;
 ; alu_core:u_core|mm_unit:u_mm|cm~1527    ; Stuck at GND due to stuck port data_in ;
-; Total Number of Removed Registers = 637 ;                                        ;
+; Total Number of Removed Registers = 894 ;                                        ;
 +-----------------------------------------+----------------------------------------+
 
 
@@ -957,12 +937,12 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 3436  ;
-; Number of registers using Synchronous Clear  ; 163   ;
-; Number of registers using Synchronous Load   ; 587   ;
+; Total registers                              ; 2393  ;
+; Number of registers using Synchronous Clear  ; 17    ;
+; Number of registers using Synchronous Load   ; 102   ;
 ; Number of registers using Asynchronous Clear ; 33    ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 3392  ;
+; Number of registers using Clock Enable       ; 2353  ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -978,102 +958,86 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+
 
 
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                        ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------+
-; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                              ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------+
-; 3:1                ; 64 bits   ; 128 LEs       ; 64 LEs               ; 64 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[249]               ;
-; 3:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|ii[2]        ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[0][5]     ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[0][0]     ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[8][0]     ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[8][6]     ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[16][0]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[16][6]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[24][1]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[24][5]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[32][1]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[32][3]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[40][3]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[40][1]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[48][2]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[48][5]    ;
-; 8:1                ; 16 bits   ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[4][6]     ;
-; 3:1                ; 128 bits  ; 256 LEs       ; 128 LEs              ; 128 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|acc[37]    ;
-; 3:1                ; 128 bits  ; 256 LEs       ; 128 LEs              ; 128 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|mb[66]     ;
-; 4:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|jj[2]        ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[3][3]     ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[3][3]     ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[11][1]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[11][7]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[19][7]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[19][3]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[27][2]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[27][5]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[35][2]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[35][0]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[43][7]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[43][5]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[4][0]     ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[4][0]     ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[12][6]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[12][7]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[21][2]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[21][1]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[28][4]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[28][0]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[36][3]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[36][1]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[45][5]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[45][6]    ;
-; 4:1                ; 128 bits  ; 256 LEs       ; 256 LEs              ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|rem[49]    ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[5][0]     ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[1][7]     ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[3][6]     ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 72 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[5][4]     ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 72 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[1][1]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[2][6]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[2][0]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[9][6]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[9][1]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[17][7]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[18][0]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[25][7]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[25][1]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[33][2]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[33][0]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[41][4]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[41][2]    ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[0][1]     ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[6][3]     ;
-; 6:1                ; 32 bits   ; 128 LEs       ; 64 LEs               ; 64 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[191]               ;
-; 6:1                ; 16 bits   ; 64 LEs        ; 48 LEs               ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[156]               ;
-; 6:1                ; 144 bits  ; 576 LEs       ; 432 LEs              ; 144 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|result[35]                ;
-; 7:1                ; 64 bits   ; 256 LEs       ; 128 LEs              ; 128 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[25]    ;
-; 7:1                ; 32 bits   ; 128 LEs       ; 64 LEs               ; 64 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[67]    ;
-; 7:1                ; 16 bits   ; 64 LEs        ; 48 LEs               ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[104]   ;
-; 7:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[117]   ;
-; 7:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[122]   ;
-; 11:1               ; 8 bits    ; 56 LEs        ; 48 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[6][5]     ;
-; 12:1               ; 8 bits    ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[2][1]     ;
-; 17:1               ; 29 bits   ; 319 LEs       ; 232 LEs              ; 87 LEs                 ; Yes        ; |jtag_alu_top|shift_reg[18]                             ;
-; 17:1               ; 3 bits    ; 33 LEs        ; 24 LEs               ; 9 LEs                  ; Yes        ; |jtag_alu_top|shift_reg[0]                              ;
-; 18:1               ; 32 bits   ; 384 LEs       ; 288 LEs              ; 96 LEs                 ; Yes        ; |jtag_alu_top|shift_reg[37]                             ;
-; 29:1               ; 8 bits    ; 152 LEs       ; 136 LEs              ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[3][4]     ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|ShiftLeft0 ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|m[2]       ;
-; 3:1                ; 16 bits   ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux37        ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|ShiftLeft1 ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|ShiftLeft1 ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux35        ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux103       ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux35        ;
-; 5:1                ; 8 bits    ; 24 LEs        ; 24 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux34        ;
-; 5:1                ; 8 bits    ; 24 LEs        ; 24 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux36        ;
-; 7:1                ; 24 bits   ; 96 LEs        ; 96 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux33        ;
-; 14:1               ; 8 bits    ; 72 LEs        ; 72 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux38        ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                     ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------+
+; 3:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|ii[0]     ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[0][5]  ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[0][7]  ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[8][7]  ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[8][2]  ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[16][3] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[16][3] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[24][4] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[24][5] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[32][5] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[32][2] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[40][0] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[40][2] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[48][2] ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[48][3] ;
+; 8:1                ; 16 bits   ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[4][5]  ;
+; 4:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|jj[0]     ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[3][3]  ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[3][6]  ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[11][0] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[11][4] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[19][3] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[19][6] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[27][4] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[27][4] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[35][4] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[35][5] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[43][0] ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[43][5] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[5][0]  ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[5][5]  ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[13][7] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[13][5] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[20][4] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[21][4] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[29][4] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[28][3] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[37][1] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[37][3] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[45][4] ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[45][2] ;
+; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[5][1]  ;
+; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[1][4]  ;
+; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[3][6]  ;
+; 16:1               ; 8 bits    ; 80 LEs        ; 72 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[5][2]  ;
+; 16:1               ; 8 bits    ; 80 LEs        ; 72 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[1][7]  ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[2][5]  ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[2][4]  ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[10][1] ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[9][4]  ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[17][3] ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[18][6] ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[25][0] ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[26][5] ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[33][4] ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[33][4] ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[41][6] ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[41][3] ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[0][5]  ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[6][2]  ;
+; 11:1               ; 8 bits    ; 56 LEs        ; 48 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[6][0]  ;
+; 12:1               ; 8 bits    ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[2][0]  ;
+; 17:1               ; 30 bits   ; 330 LEs       ; 180 LEs              ; 150 LEs                ; Yes        ; |jtag_alu_top|shift_reg[12]                          ;
+; 17:1               ; 2 bits    ; 22 LEs        ; 14 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|shift_reg[1]                           ;
+; 18:1               ; 32 bits   ; 384 LEs       ; 224 LEs              ; 160 LEs                ; Yes        ; |jtag_alu_top|shift_reg[45]                          ;
+; 29:1               ; 8 bits    ; 152 LEs       ; 136 LEs              ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[3][5]  ;
+; 3:1                ; 16 bits   ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux37     ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux38     ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux34     ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux34     ;
+; 5:1                ; 8 bits    ; 24 LEs        ; 24 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux33     ;
+; 5:1                ; 8 bits    ; 24 LEs        ; 24 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux34     ;
+; 7:1                ; 24 bits   ; 96 LEs        ; 96 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux33     ;
+; 14:1               ; 8 bits    ; 72 LEs        ; 72 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux103    ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------+
 
 
 +-----------------------------------------------------------------------+
@@ -1100,86 +1064,6 @@ Note: In order to hide this table in the UI and the text report file, please set
 +------+-------+----------+--------------------------------+
 ; n[0] ; Input ; Info     ; Stuck at VCC                   ;
 +------+-------+----------+--------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g2[3].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; y[14..0]    ; Input ; Info     ; Stuck at GND                             ;
-; y[143]      ; Input ; Info     ; Stuck at GND                             ;
-; z[143..128] ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[4].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..140] ; Input ; Info     ; Stuck at GND                             ;
-; x[11..0]    ; Input ; Info     ; Stuck at GND                             ;
-; y[143..141] ; Input ; Info     ; Stuck at GND                             ;
-; y[12..0]    ; Input ; Info     ; Stuck at GND                             ;
-; z[143..142] ; Input ; Info     ; Stuck at GND                             ;
-; z[13..0]    ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[3].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..137] ; Input ; Info     ; Stuck at GND                             ;
-; x[8..0]     ; Input ; Info     ; Stuck at GND                             ;
-; y[143..138] ; Input ; Info     ; Stuck at GND                             ;
-; y[9..0]     ; Input ; Info     ; Stuck at GND                             ;
-; z[143..139] ; Input ; Info     ; Stuck at GND                             ;
-; z[10..0]    ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[2].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..134] ; Input ; Info     ; Stuck at GND                             ;
-; x[5..0]     ; Input ; Info     ; Stuck at GND                             ;
-; y[143..135] ; Input ; Info     ; Stuck at GND                             ;
-; y[6..0]     ; Input ; Info     ; Stuck at GND                             ;
-; z[143..136] ; Input ; Info     ; Stuck at GND                             ;
-; z[7..0]     ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[1].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..131] ; Input ; Info     ; Stuck at GND                             ;
-; x[2..0]     ; Input ; Info     ; Stuck at GND                             ;
-; y[143..132] ; Input ; Info     ; Stuck at GND                             ;
-; y[3..0]     ; Input ; Info     ; Stuck at GND                             ;
-; z[143..133] ; Input ; Info     ; Stuck at GND                             ;
-; z[4..0]     ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[0].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..128] ; Input ; Info     ; Stuck at GND                             ;
-; y[143..129] ; Input ; Info     ; Stuck at GND                             ;
-; y[0]        ; Input ; Info     ; Stuck at GND                             ;
-; z[143..130] ; Input ; Info     ; Stuck at GND                             ;
-; z[1..0]     ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
 
 
 +---------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -1227,27 +1111,25 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
 ; boundary_port         ; 40                          ;
-; cycloneiii_ff         ; 3350                        ;
-;     ENA               ; 2746                        ;
-;     ENA SCLR          ; 15                          ;
-;     ENA SCLR SLD      ; 127                         ;
-;     ENA SLD           ; 446                         ;
-;     SCLR              ; 5                           ;
-;     SCLR SLD          ; 4                           ;
+; cycloneiii_ff         ; 2307                        ;
+;     ENA               ; 2205                        ;
+;     ENA SLD           ; 90                          ;
+;     SCLR              ; 3                           ;
+;     SCLR SLD          ; 2                           ;
 ;     plain             ; 7                           ;
-; cycloneiii_lcell_comb ; 10397                       ;
-;     arith             ; 979                         ;
-;         2 data inputs ; 78                          ;
-;         3 data inputs ; 901                         ;
-;     normal            ; 9418                        ;
-;         0 data inputs ; 38                          ;
-;         1 data inputs ; 25                          ;
-;         2 data inputs ; 1836                        ;
-;         3 data inputs ; 1588                        ;
-;         4 data inputs ; 5931                        ;
+; cycloneiii_lcell_comb ; 3384                        ;
+;     arith             ; 563                         ;
+;         2 data inputs ; 67                          ;
+;         3 data inputs ; 496                         ;
+;     normal            ; 2821                        ;
+;         0 data inputs ; 35                          ;
+;         1 data inputs ; 23                          ;
+;         2 data inputs ; 446                         ;
+;         3 data inputs ; 648                         ;
+;         4 data inputs ; 1669                        ;
 ;                       ;                             ;
-; Max LUT depth         ; 29.70                       ;
-; Average LUT depth     ; 10.22                       ;
+; Max LUT depth         ; 8.70                        ;
+; Average LUT depth     ; 5.84                        ;
 +-----------------------+-----------------------------+
 
 
@@ -1256,7 +1138,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:12     ;
+; Top            ; 00:00:03     ;
 +----------------+--------------+
 
 
@@ -1266,18 +1148,17 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
-    Info: Processing started: Fri Dec 25 03:36:37 2026
+    Info: Processing started: Fri Dec 25 04:06:25 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off jtag_alu -c jtag_alu
 Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
 Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/jtag_alu_top.sv
     Info (12023): Found entity 1: jtag_alu_top File: E:/fpga_alu/rtl/jtag_alu_top.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/alu_core.sv
     Info (12023): Found entity 1: alu_core File: E:/fpga_alu/rtl/alu_core.sv Line: 1
-Info (12021): Found 2 design units, including 2 entities, in source file /fpga_alu/rtl/mul_csa16.sv
-    Info (12023): Found entity 1: csa144 File: E:/fpga_alu/rtl/mul_csa16.sv Line: 1
-    Info (12023): Found entity 2: mul_unit File: E:/fpga_alu/rtl/mul_csa16.sv Line: 6
-Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/div_radix4.sv
-    Info (12023): Found entity 1: div_unit File: E:/fpga_alu/rtl/div_radix4.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/mul_stub.sv
+    Info (12023): Found entity 1: mul_unit File: E:/fpga_alu/rtl/mul_stub.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/div_stub.sv
+    Info (12023): Found entity 1: div_unit File: E:/fpga_alu/rtl/div_stub.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/mm_vector.sv
     Info (12023): Found entity 1: mm_unit File: E:/fpga_alu/rtl/mm_vector.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/umul8.sv
@@ -1297,14 +1178,13 @@ Info (12128): Elaborating entity "sld_jtag_endpoint_adapter" for hierarchy "sld_
 Info (12128): Elaborating entity "sld_jtag_endpoint_adapter_impl" for hierarchy "sld_virtual_jtag:u_vjtag|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst|sld_jtag_endpoint_adapter:jtag_signal_adapter|sld_jtag_endpoint_adapter_impl:sld_jtag_endpoint_adapter_impl_inst" File: e:/quartus_23/quartus/libraries/megafunctions/sld_jtag_endpoint_adapter.vhd Line: 232
 Info (12128): Elaborating entity "alu_core" for hierarchy "alu_core:u_core" File: E:/fpga_alu/rtl/jtag_alu_top.sv Line: 57
 Info (12128): Elaborating entity "mul_unit" for hierarchy "alu_core:u_core|mul_unit:u_mul" File: E:/fpga_alu/rtl/alu_core.sv Line: 54
-Info (12128): Elaborating entity "csa144" for hierarchy "alu_core:u_core|mul_unit:u_mul|csa144:g1[0].u" File: E:/fpga_alu/rtl/mul_csa16.sv Line: 33
 Info (12128): Elaborating entity "div_unit" for hierarchy "alu_core:u_core|div_unit:u_div" File: E:/fpga_alu/rtl/alu_core.sv Line: 61
 Info (12128): Elaborating entity "mm_unit" for hierarchy "alu_core:u_core|mm_unit:u_mm" File: E:/fpga_alu/rtl/alu_core.sv Line: 69
 Warning (10230): Verilog HDL assignment warning at mm_vector.sv(19): truncated value with size 32 to match size of target (7) File: E:/fpga_alu/rtl/mm_vector.sv Line: 19
 Warning (10027): Verilog HDL or VHDL warning at the mm_vector.sv(63): index expression is not wide enough to address all of the elements in the array File: E:/fpga_alu/rtl/mm_vector.sv Line: 63
 Info (12128): Elaborating entity "umul8" for hierarchy "alu_core:u_core|mm_unit:u_mm|umul8:g_vec[0].u" File: E:/fpga_alu/rtl/mm_vector.sv Line: 41
 Info (11170): Starting IP generation for the debug fabric: alt_sld_fab.
-Info (11172): 2026.12.25.03:36:48 Progress: Loading slde789d124/alt_sld_fab_wrapper_hw.tcl
+Info (11172): 2026.12.25.04:06:36 Progress: Loading slde789d124/alt_sld_fab_wrapper_hw.tcl
 Info (11172): Alt_sld_fab.alt_sld_fab: SLD fabric agents which did not specify prefer_host were connected to JTAG
 Info (11172): Alt_sld_fab: Generating alt_sld_fab "alt_sld_fab" for QUARTUS_SYNTH
 Info (11172): Alt_sld_fab: "alt_sld_fab" instantiated alt_sld_fab "alt_sld_fab"
@@ -1334,15 +1214,15 @@ Info (286031): Timing-Driven Synthesis is running on partition "Top"
 Info (144001): Generated suppressed messages file E:/fpga_alu/quartus/output_files/jtag_alu.map.smsg
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 13027 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 5633 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 4 input pins
     Info (21059): Implemented 1 output pins
-    Info (21061): Implemented 13021 logic cells
+    Info (21061): Implemented 5627 logic cells
 Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 3 warnings
-    Info: Peak virtual memory: 5001 megabytes
-    Info: Processing ended: Fri Dec 25 03:37:10 2026
-    Info: Elapsed time: 00:00:33
-    Info: Total CPU time (on all processors): 00:00:22
+    Info: Peak virtual memory: 4981 megabytes
+    Info: Processing ended: Fri Dec 25 04:06:48 2026
+    Info: Elapsed time: 00:00:23
+    Info: Total CPU time (on all processors): 00:00:14
 
 
 +------------------------------------------+
