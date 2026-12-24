@@ -1,0 +1,19 @@
+# Quartus temporaries
+quartus/db/
+quartus/incremental_db/
+quartus/greybox_tmp/
+quartus/simulation/
+quartus/output_files/*
+*.qws
+*.bak
+*.jdi
+# keep the bitstream and reports so a checkout can be demonstrated without recompiling
+!quartus/output_files/*.sof
+!quartus/output_files/*.fit.summary
+!quartus/output_files/*.fit.rpt
+!quartus/output_files/*.sta.rpt
+# host / sim temporaries
+__pycache__/
+temp_alu_batch.tcl
+compare_*.csv
+*.vvp
