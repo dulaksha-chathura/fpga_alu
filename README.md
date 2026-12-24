@@ -1,5 +1,5 @@
-# DE0-Nano JTAG ALU: integrated build
-Branch `main`. Target EP4CE22F17C6, 50 MHz. All arithmetic is written from gates and adders (no `*`, `/` or IP);
+# DE0-Nano JTAG ALU: Integer multiplier
+Branch `feat/multiplier`. Target EP4CE22F17C6, 50 MHz. All arithmetic is written from gates and adders (no `*`, `/` or IP);
 only the Virtual JTAG primitive is used, to talk to the PC.
 
 ## Branches
@@ -15,9 +15,12 @@ only the Virtual JTAG primitive is used, to talk to the PC.
 
 ## Demonstrate (on this branch)
     python tools/program.py
-    cd host && python fpga_alu.py
+    cd host && python demo_shiftadd.py
+    cd host && python demo_booth4.py
+    cd host && python demo_csa16.py
+    cd host && python compare.py
 
 ## Simulate
-    iverilog -g2012 -DHAS_MUL -DHAS_DIV -DHAS_MM -o t.vvp rtl/[!j]*.sv sim/tb_core.sv && vvp t.vvp
+    iverilog -g2012 -DHAS_MUL -o t.vvp rtl/[!j]*.sv sim/tb_core.sv && vvp t.vvp
 
 Logic cost per architecture: quartus/output_files/jtag_alu.fit.rpt, "Resource Utilization by Entity".
