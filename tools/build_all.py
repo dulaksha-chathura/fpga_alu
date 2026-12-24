@@ -7,6 +7,7 @@ def run(*a, **k): subprocess.run(a, check=True, **k)
 for branch, tag in TAGS.items():
     run("git", "checkout", branch)
     run(SH, "--flow", "compile", "jtag_alu", cwd="quartus")
+    run("git", "checkout", "--", "quartus/jtag_alu.qsf")  # Quartus rewrites it
     out = "quartus/output_files/jtag_alu"
     run("git", "add", "-f", out + ".sof", out + ".fit.summary", out + ".fit.rpt", out + ".sta.rpt")
     run("git", "commit", "--allow-empty", "-m", f"build: bitstream and reports for {branch}")
