@@ -1,0 +1,9 @@
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/*
+!quartus/output_files/*.sof
+!quartus/output_files/*.map.rpt
+!quartus/output_files/*.flow.rpt
+!quartus/output_files/*.sta.summary
+__pycache__/
+*.pyc
