@@ -42,9 +42,9 @@
 
 - **Selected Units:** Multiplier = `impl/mul-csa16`, Divider = `impl/div-radix4`, MatMul = `impl/mm-rowpar`
 
-- **Total Chip Logic Elements:** 11524 / 22,320 (51.6%)
+- **Total Chip Logic Elements:** 17588 / 22,320 (78.8%)
 
 - **JTAG Shell Overhead (`u_vjtag`):** 1 LEs
 
-- **Worst-Case Fmax (Slow 85C):** 47.59 MHz
+- **Worst-Case Fmax (Slow 85C):** 48.64 MHz
 
