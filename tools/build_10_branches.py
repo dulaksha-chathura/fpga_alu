@@ -15,7 +15,7 @@ BRANCH_FILES = {
     "impl/mm-rowpar":     ["../rtl/mul_stub.sv",      "../rtl/div_stub.sv",      "../rtl/mm_rowpar.sv", "../rtl/umul8.sv"],
     "impl/mm-serial":     ["../rtl/mul_stub.sv",      "../rtl/div_stub.sv",      "../rtl/mm_serial.sv", "../rtl/umul8.sv"],
     "impl/mm-vector":     ["../rtl/mul_stub.sv",      "../rtl/div_stub.sv",      "../rtl/mm_vector.sv", "../rtl/umul8.sv"],
-    "main":               ["../rtl/mul_csa16.sv",     "../rtl/div_radix4.sv",    "../rtl/mm_vector.sv", "../rtl/umul8.sv"],
+    "main":              ["../rtl/mul_csa16.sv",     "../rtl/div_radix4.sv",    "../rtl/mm_rowpar.sv", "../rtl/umul8.sv"],
 }
 
 

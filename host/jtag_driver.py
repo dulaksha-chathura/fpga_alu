@@ -24,12 +24,12 @@ class FPGAJtagClient:
         for kind, addr, val in ops:
             if kind == "W":
                 ir = 0x80 | (addr & 0x7F)
-                tcl.append(f'device_ir_shift -instance_index 0 -ir_value {ir} -no_captured_ir_value')
-                tcl.append(f'device_dr_shift -instance_index 0 -length 64 -dr_value {val:016X} -value_in_hex -no_captured_dr_value')
+                tcl.append(f'device_virtual_ir_shift -instance_index 0 -ir_value {ir} -no_captured_ir_value')
+                tcl.append(f'device_virtual_dr_shift -instance_index 0 -length 64 -dr_value {val:016X} -value_in_hex -no_captured_dr_value')
             else:
                 ir = addr & 0x7F
-                tcl.append(f'device_ir_shift -instance_index 0 -ir_value {ir} -no_captured_ir_value')
-                tcl.append('set r [device_dr_shift -instance_index 0 -length 64 -dr_value 0000000000000000 -value_in_hex]')
+                tcl.append(f'device_virtual_ir_shift -instance_index 0 -ir_value {ir} -no_captured_ir_value')
+                tcl.append('set r [device_virtual_dr_shift -instance_index 0 -length 64 -dr_value 0000000000000000 -value_in_hex]')
                 tcl.append('puts "RD:$r"')
         tcl.extend(['device_unlock', 'close_device'])
 
