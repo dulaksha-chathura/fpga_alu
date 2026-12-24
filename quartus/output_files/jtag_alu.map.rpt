@@ -1,5 +1,5 @@
 Analysis & Synthesis report for jtag_alu
-Fri Dec 25 03:37:10 2026
+Fri Dec 25 04:01:43 2026
 Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
 
 
@@ -20,18 +20,11 @@ Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
  12. Multiplexer Restructuring Statistics (Restructuring Performed)
  13. Parameter Settings for User Entity Instance: sld_virtual_jtag:u_vjtag
  14. Port Connectivity Checks: "alu_core:u_core|mm_unit:u_mm"
- 15. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g2[3].u"
- 16. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[4].u"
- 17. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[3].u"
- 18. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[2].u"
- 19. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[1].u"
- 20. Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[0].u"
- 21. Port Connectivity Checks: "sld_virtual_jtag:u_vjtag"
- 22. Virtual JTAG Settings
- 23. Post-Synthesis Netlist Statistics for Top Partition
- 24. Elapsed Time Per Partition
- 25. Analysis & Synthesis Messages
- 26. Analysis & Synthesis Suppressed Messages
+ 15. Port Connectivity Checks: "sld_virtual_jtag:u_vjtag"
+ 16. Virtual JTAG Settings
+ 17. Post-Synthesis Netlist Statistics for Top Partition
+ 18. Elapsed Time Per Partition
+ 19. Analysis & Synthesis Messages
 
 
 
@@ -58,15 +51,15 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                        ;
 +------------------------------------+------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Fri Dec 25 03:37:10 2026          ;
+; Analysis & Synthesis Status        ; Successful - Fri Dec 25 04:01:43 2026          ;
 ; Quartus Prime Version              ; 23.1std.0 Build 991 11/28/2023 SC Lite Edition ;
 ; Revision Name                      ; jtag_alu                                       ;
 ; Top-level Entity Name              ; jtag_alu_top                                   ;
 ; Family                             ; Cyclone IV E                                   ;
-; Total logic elements               ; 12,599                                         ;
-;     Total combinational functions  ; 10,517                                         ;
-;     Dedicated logic registers      ; 3,436                                          ;
-; Total registers                    ; 3436                                           ;
+; Total logic elements               ; 1,958                                          ;
+;     Total combinational functions  ; 1,572                                          ;
+;     Dedicated logic registers      ; 1,200                                          ;
+; Total registers                    ; 1200                                           ;
 ; Total pins                         ; 1                                              ;
 ; Total virtual pins                 ; 0                                              ;
 ; Total memory bits                  ; 0                                              ;
@@ -170,18 +163,19 @@ https://fpgasoftware.intel.com/eula.
 ; Number detected on machine ; 16          ;
 ; Maximum allowed            ; 10          ;
 ;                            ;             ;
-; Average used               ; 1.01        ;
+; Average used               ; 1.00        ;
 ; Maximum used               ; 10          ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
-;     Processor 2            ;   0.1%      ;
-;     Processor 3            ;   0.1%      ;
-;     Processor 4            ;   0.1%      ;
-;     Processor 5            ;   0.1%      ;
-;     Processor 6            ;   0.1%      ;
+;     Processor 2            ;   0.0%      ;
+;     Processor 3            ;   0.0%      ;
+;     Processor 4            ;   0.0%      ;
+;     Processor 5            ;   0.0%      ;
+;     Processor 6            ;   0.0%      ;
 ;     Processor 7            ;   0.0%      ;
-;     Processors 8-10        ;   0.0%      ;
+;     Processor 8            ;   0.0%      ;
+;     Processors 9-10        ;   0.0%      ;
 +----------------------------+-------------+
 
 
@@ -192,10 +186,9 @@ https://fpgasoftware.intel.com/eula.
 +--------------------------------------------------------------------+-----------------+----------------------------------------------+----------------------------------------------------------------------------------------+-------------+
 ; ../rtl/jtag_alu_top.sv                                             ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/jtag_alu_top.sv                                                        ;             ;
 ; ../rtl/alu_core.sv                                                 ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/alu_core.sv                                                            ;             ;
-; ../rtl/mul_csa16.sv                                                ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mul_csa16.sv                                                           ;             ;
-; ../rtl/div_radix4.sv                                               ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/div_radix4.sv                                                          ;             ;
-; ../rtl/mm_vector.sv                                                ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mm_vector.sv                                                           ;             ;
-; ../rtl/umul8.sv                                                    ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/umul8.sv                                                               ;             ;
+; ../rtl/mul_shiftadd.sv                                             ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mul_shiftadd.sv                                                        ;             ;
+; ../rtl/div_stub.sv                                                 ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/div_stub.sv                                                            ;             ;
+; ../rtl/mm_stub.sv                                                  ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mm_stub.sv                                                             ;             ;
 ; sld_virtual_jtag.v                                                 ; yes             ; Megafunction                                 ; e:/quartus_23/quartus/libraries/megafunctions/sld_virtual_jtag.v                       ;             ;
 ; sld_virtual_jtag_basic.v                                           ; yes             ; Megafunction                                 ; e:/quartus_23/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v                 ;             ;
 ; sld_jtag_endpoint_adapter.vhd                                      ; yes             ; Encrypted Megafunction                       ; e:/quartus_23/quartus/libraries/megafunctions/sld_jtag_endpoint_adapter.vhd            ;             ;
@@ -209,9 +202,6 @@ https://fpgasoftware.intel.com/eula.
 ; db/ip/slde789d124/submodules/alt_sld_fab_alt_sld_fab_splitter.sv   ; yes             ; Encrypted Auto-Found SystemVerilog HDL File  ; E:/fpga_alu/quartus/db/ip/slde789d124/submodules/alt_sld_fab_alt_sld_fab_splitter.sv   ; alt_sld_fab ;
 ; sld_jtag_hub.vhd                                                   ; yes             ; Encrypted Megafunction                       ; e:/quartus_23/quartus/libraries/megafunctions/sld_jtag_hub.vhd                         ;             ;
 ; sld_rom_sr.vhd                                                     ; yes             ; Encrypted Megafunction                       ; e:/quartus_23/quartus/libraries/megafunctions/sld_rom_sr.vhd                           ;             ;
-; ../rtl/mul_shiftadd.sv                                             ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mul_shiftadd.sv                                                        ;             ;
-; ../rtl/div_stub.sv                                                 ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/div_stub.sv                                                            ;             ;
-; ../rtl/mm_stub.sv                                                  ; yes             ; User SystemVerilog HDL File                  ; E:/fpga_alu/rtl/mm_stub.sv                                                             ;             ;
 +--------------------------------------------------------------------+-----------------+----------------------------------------------+----------------------------------------------------------------------------------------+-------------+
 
 
@@ -220,20 +210,20 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------+-----------+
 ; Resource                                    ; Usage     ;
 +---------------------------------------------+-----------+
-; Estimated Total logic elements              ; 12,599    ;
+; Estimated Total logic elements              ; 1,958     ;
 ;                                             ;           ;
-; Total combinational functions               ; 10517     ;
+; Total combinational functions               ; 1572      ;
 ; Logic element usage by number of LUT inputs ;           ;
-;     -- 4 input functions                    ; 5982      ;
-;     -- 3 input functions                    ; 2522      ;
-;     -- <=2 input functions                  ; 2013      ;
+;     -- 4 input functions                    ; 873       ;
+;     -- 3 input functions                    ; 393       ;
+;     -- <=2 input functions                  ; 306       ;
 ;                                             ;           ;
 ; Logic elements by mode                      ;           ;
-;     -- normal mode                          ; 9530      ;
-;     -- arithmetic mode                      ; 987       ;
+;     -- normal mode                          ; 1392      ;
+;     -- arithmetic mode                      ; 180       ;
 ;                                             ;           ;
-; Total registers                             ; 3436      ;
-;     -- Dedicated logic registers            ; 3436      ;
+; Total registers                             ; 1200      ;
+;     -- Dedicated logic registers            ; 1200      ;
 ;     -- I/O registers                        ; 0         ;
 ;                                             ;           ;
 ; I/O pins                                    ; 1         ;
@@ -241,9 +231,9 @@ https://fpgasoftware.intel.com/eula.
 ; Embedded Multiplier 9-bit elements          ; 0         ;
 ;                                             ;           ;
 ; Maximum fan-out node                        ; clk~input ;
-; Maximum fan-out                             ; 3214      ;
-; Total fan-out                               ; 47035     ;
-; Average fan-out                             ; 3.37      ;
+; Maximum fan-out                             ; 978       ;
+; Total fan-out                               ; 10010     ;
+; Average fan-out                             ; 3.60      ;
 +---------------------------------------------+-----------+
 
 
@@ -252,33 +242,9 @@ https://fpgasoftware.intel.com/eula.
 +-----------------------------------------------------------------------------------------------------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------+
 ; Compilation Hierarchy Node                                                                                                              ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                                                                                                                                                                                                                                                      ; Entity Name                       ; Library Name ;
 +-----------------------------------------------------------------------------------------------------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------+
-; |jtag_alu_top                                                                                                                           ; 10517 (530)         ; 3436 (139)                ; 0           ; 0            ; 0       ; 0         ; 1    ; 0            ; |jtag_alu_top                                                                                                                                                                                                                                                                                                                                            ; jtag_alu_top                      ; work         ;
-;    |alu_core:u_core|                                                                                                                    ; 9866 (453)          ; 3211 (581)                ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core                                                                                                                                                                                                                                                                                                                            ; alu_core                          ; work         ;
-;       |div_unit:u_div|                                                                                                                  ; 821 (821)           ; 396 (396)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|div_unit:u_div                                                                                                                                                                                                                                                                                                             ; div_unit                          ; work         ;
-;       |mm_unit:u_mm|                                                                                                                    ; 2976 (2080)         ; 1844 (1844)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm                                                                                                                                                                                                                                                                                                               ; mm_unit                           ; work         ;
-;          |umul8:g_vec[0].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[0].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
-;          |umul8:g_vec[1].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[1].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
-;          |umul8:g_vec[2].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[2].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
-;          |umul8:g_vec[3].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[3].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
-;          |umul8:g_vec[4].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[4].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
-;          |umul8:g_vec[5].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[5].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
-;          |umul8:g_vec[6].u|                                                                                                             ; 128 (128)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|umul8:g_vec[6].u                                                                                                                                                                                                                                                                                              ; umul8                             ; work         ;
-;       |mul_unit:u_mul|                                                                                                                  ; 5616 (1740)         ; 390 (390)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul                                                                                                                                                                                                                                                                                                             ; mul_unit                          ; work         ;
-;          |csa144:g1[0].u|                                                                                                               ; 255 (255)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[0].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g1[1].u|                                                                                                               ; 255 (255)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[1].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g1[2].u|                                                                                                               ; 254 (254)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[2].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g1[3].u|                                                                                                               ; 255 (255)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[3].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g1[4].u|                                                                                                               ; 256 (256)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g1[4].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g2[0].u|                                                                                                               ; 255 (255)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g2[0].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g2[1].u|                                                                                                               ; 256 (256)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g2[1].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g2[2].u|                                                                                                               ; 254 (254)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g2[2].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g2[3].u|                                                                                                               ; 243 (243)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g2[3].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g3[0].u|                                                                                                               ; 256 (256)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g3[0].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g3[1].u|                                                                                                               ; 256 (256)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g3[1].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g4[0].u|                                                                                                               ; 259 (259)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g4[0].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:g4[1].u|                                                                                                               ; 265 (265)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:g4[1].u                                                                                                                                                                                                                                                                                              ; csa144                            ; work         ;
-;          |csa144:u5|                                                                                                                    ; 272 (272)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:u5                                                                                                                                                                                                                                                                                                   ; csa144                            ; work         ;
-;          |csa144:u6|                                                                                                                    ; 285 (285)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|csa144:u6                                                                                                                                                                                                                                                                                                   ; csa144                            ; work         ;
+; |jtag_alu_top                                                                                                                           ; 1572 (434)          ; 1200 (139)                ; 0           ; 0            ; 0       ; 0         ; 1    ; 0            ; |jtag_alu_top                                                                                                                                                                                                                                                                                                                                            ; jtag_alu_top                      ; work         ;
+;    |alu_core:u_core|                                                                                                                    ; 1017 (388)          ; 975 (580)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core                                                                                                                                                                                                                                                                                                                            ; alu_core                          ; work         ;
+;       |mul_unit:u_mul|                                                                                                                  ; 629 (629)           ; 395 (395)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul                                                                                                                                                                                                                                                                                                             ; mul_unit                          ; work         ;
 ;    |sld_hub:auto_hub|                                                                                                                   ; 120 (1)             ; 86 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|sld_hub:auto_hub                                                                                                                                                                                                                                                                                                                           ; sld_hub                           ; altera_sld   ;
 ;       |alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric| ; 119 (0)             ; 86 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric                                                                                                                                                                                           ; alt_sld_fab_with_jtag_input       ; altera_sld   ;
 ;          |alt_sld_fab:instrumentation_fabric|                                                                                           ; 119 (0)             ; 86 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |jtag_alu_top|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric                                                                                                                                                        ; alt_sld_fab                       ; alt_sld_fab  ;
@@ -306,650 +272,14 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +--------+--------------+---------+--------------+--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
 
 
-+----------------------------------------------------------------------------------+
-; Registers Removed During Synthesis                                               ;
-+-----------------------------------------+----------------------------------------+
-; Register name                           ; Reason for Removal                     ;
-+-----------------------------------------+----------------------------------------+
-; alu_core:u_core|mm_unit:u_mm|cm~31      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~95      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~159     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~223     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~287     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~351     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~415     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~479     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~543     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~607     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~671     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~735     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~799     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~863     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~927     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~991     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1055    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1119    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1183    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1247    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1311    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1375    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1439    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1503    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1567    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~24      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~88      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~152     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~216     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~280     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~344     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~408     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~472     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~536     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~600     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~664     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~728     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~792     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~856     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~920     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~984     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1048    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1112    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1176    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1240    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1304    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1368    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1432    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1496    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1560    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~56      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~120     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~184     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~248     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~312     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~376     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~440     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~504     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~568     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~632     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~696     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~760     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~824     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~888     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~952     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1016    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1080    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1144    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1208    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1272    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1336    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1400    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1464    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1528    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~25      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~89      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~153     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~217     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~281     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~345     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~409     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~473     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~537     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~601     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~665     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~729     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~793     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~857     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~921     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~985     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1049    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1113    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1177    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1241    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1305    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1369    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1433    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1497    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1561    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~57      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~121     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~185     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~249     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~313     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~377     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~441     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~505     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~569     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~633     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~697     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~761     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~825     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~889     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~953     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1017    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1081    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1145    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1209    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1273    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1337    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1401    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1465    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1529    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~26      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~90      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~154     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~218     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~282     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~346     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~410     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~474     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~538     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~602     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~666     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~730     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~794     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~858     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~922     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~986     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1050    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1114    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1178    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1242    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1306    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1370    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1434    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1498    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1562    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~58      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~122     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~186     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~250     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~314     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~378     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~442     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~506     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~570     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~634     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~698     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~762     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~826     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~890     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~954     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1018    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1082    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1146    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1210    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1274    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1338    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1402    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1466    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1530    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~27      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~91      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~155     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~219     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~283     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~347     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~411     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~475     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~539     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~603     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~667     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~731     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~795     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~859     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~923     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~987     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1051    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1115    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1179    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1243    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1307    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1371    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1435    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1499    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1563    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~19      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~83      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~147     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~211     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~275     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~339     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~403     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~467     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~531     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~595     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~659     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~723     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~787     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~851     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~915     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~979     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1043    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1107    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1171    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1235    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1299    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1363    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1427    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1491    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1555    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~59      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~123     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~187     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~251     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~315     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~379     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~443     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~507     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~571     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~635     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~699     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~763     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~827     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~891     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~955     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1019    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1083    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1147    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1211    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1275    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1339    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1403    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1467    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1531    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~51      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~115     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~179     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~243     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~307     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~371     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~435     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~499     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~563     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~627     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~691     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~755     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~819     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~883     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~947     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1011    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1075    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1139    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1203    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1267    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1331    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1395    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1459    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1523    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~28      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~92      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~156     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~220     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~284     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~348     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~412     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~476     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~540     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~604     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~668     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~732     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~796     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~860     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~924     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~988     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1052    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1116    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1180    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1244    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1308    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1372    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1436    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1500    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1564    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~20      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~84      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~148     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~212     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~276     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~340     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~404     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~468     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~532     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~596     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~660     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~724     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~788     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~852     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~916     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~980     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1044    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1108    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1172    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1236    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1300    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1364    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1428    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1492    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1556    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~60      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~124     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~188     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~252     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~316     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~380     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~444     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~508     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~572     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~636     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~700     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~764     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~828     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~892     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~956     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1020    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1084    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1148    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1212    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1276    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1340    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1404    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1468    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1532    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~52      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~116     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~180     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~244     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~308     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~372     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~436     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~500     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~564     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~628     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~692     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~756     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~820     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~884     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~948     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1012    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1076    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1140    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1204    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1268    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1332    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1396    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1460    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1524    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~29      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~93      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~157     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~221     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~285     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~349     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~413     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~477     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~541     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~605     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~669     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~733     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~797     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~861     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~925     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~989     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1053    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1117    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1181    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1245    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1309    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1373    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1437    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1501    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1565    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~21      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~85      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~149     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~213     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~277     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~341     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~405     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~469     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~533     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~597     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~661     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~725     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~789     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~853     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~917     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~981     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1045    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1109    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1173    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1237    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1301    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1365    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1429    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1493    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1557    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~61      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~125     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~189     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~253     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~317     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~381     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~445     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~509     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~573     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~637     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~701     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~765     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~829     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~893     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~957     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1021    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1085    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1149    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1213    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1277    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1341    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1405    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1469    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1533    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~53      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~117     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~181     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~245     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~309     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~373     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~437     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~501     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~565     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~629     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~693     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~757     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~821     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~885     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~949     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1013    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1077    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1141    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1205    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1269    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1333    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1397    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1461    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1525    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~30      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~94      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~158     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~222     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~286     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~350     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~414     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~478     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~542     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~606     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~670     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~734     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~798     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~862     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~926     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~990     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1054    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1118    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1182    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1246    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1310    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1374    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1438    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1502    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1566    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~22      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~86      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~150     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~214     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~278     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~342     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~406     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~470     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~534     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~598     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~662     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~726     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~790     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~854     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~918     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~982     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1046    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1110    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1174    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1238    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1302    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1366    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1430    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1494    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1558    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~62      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~126     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~190     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~254     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~318     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~382     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~446     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~510     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~574     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~638     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~702     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~766     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~830     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~894     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~958     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1022    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1086    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1150    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1214    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1278    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1342    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1406    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1470    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1534    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~54      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~118     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~182     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~246     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~310     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~374     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~438     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~502     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~566     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~630     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~694     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~758     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~822     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~886     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~950     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1014    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1078    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1142    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1206    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1270    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1334    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1398    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1462    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1526    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~23      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~87      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~151     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~215     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~279     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~343     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~407     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~471     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~535     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~599     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~663     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~727     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~791     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~855     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~919     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~983     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1047    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1111    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1175    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1239    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1303    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1367    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1431    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1495    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1559    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~63      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~127     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~191     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~255     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~319     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~383     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~447     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~511     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~575     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~639     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~703     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~767     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~831     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~895     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~959     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1023    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1087    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1151    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1215    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1279    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1343    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1407    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1471    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1535    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~55      ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~119     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~183     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~247     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~311     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~375     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~439     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~503     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~567     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~631     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~695     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~759     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~823     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~887     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~951     ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1015    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1079    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1143    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1207    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1271    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1335    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1399    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1463    ; Stuck at GND due to stuck port data_in ;
-; alu_core:u_core|mm_unit:u_mm|cm~1527    ; Stuck at GND due to stuck port data_in ;
-; Total Number of Removed Registers = 637 ;                                        ;
-+-----------------------------------------+----------------------------------------+
++--------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                             ;
++---------------------------------------+----------------------------------------+
+; Register name                         ; Reason for Removal                     ;
++---------------------------------------+----------------------------------------+
+; alu_core:u_core|div0_r                ; Stuck at GND due to stuck port data_in ;
+; Total Number of Removed Registers = 1 ;                                        ;
++---------------------------------------+----------------------------------------+
 
 
 +------------------------------------------------------+
@@ -957,12 +287,12 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 3436  ;
-; Number of registers using Synchronous Clear  ; 163   ;
-; Number of registers using Synchronous Load   ; 587   ;
+; Total registers                              ; 1200  ;
+; Number of registers using Synchronous Clear  ; 249   ;
+; Number of registers using Synchronous Load   ; 453   ;
 ; Number of registers using Asynchronous Clear ; 33    ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 3392  ;
+; Number of registers using Clock Enable       ; 1163  ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -983,96 +313,20 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                              ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------+
-; 3:1                ; 64 bits   ; 128 LEs       ; 64 LEs               ; 64 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[249]               ;
-; 3:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|ii[2]        ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[0][5]     ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[0][0]     ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[8][0]     ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[8][6]     ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[16][0]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[16][6]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[24][1]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[24][5]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[32][1]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[32][3]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[40][3]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[40][1]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[48][2]    ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[48][5]    ;
-; 8:1                ; 16 bits   ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[4][6]     ;
-; 3:1                ; 128 bits  ; 256 LEs       ; 128 LEs              ; 128 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|acc[37]    ;
-; 3:1                ; 128 bits  ; 256 LEs       ; 128 LEs              ; 128 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|mb[66]     ;
-; 4:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|jj[2]        ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[3][3]     ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[3][3]     ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[11][1]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[11][7]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[19][7]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[19][3]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[27][2]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[27][5]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[35][2]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[35][0]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[43][7]    ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[43][5]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[4][0]     ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[4][0]     ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[12][6]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[12][7]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[21][2]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[21][1]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[28][4]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[28][0]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[36][3]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[36][1]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[45][5]    ;
-; 4:1                ; 16 bits   ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[45][6]    ;
-; 4:1                ; 128 bits  ; 256 LEs       ; 256 LEs              ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|rem[49]    ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[5][0]     ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[1][7]     ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 80 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[3][6]     ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 72 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[5][4]     ;
-; 16:1               ; 8 bits    ; 80 LEs        ; 72 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[1][1]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[2][6]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[2][0]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[9][6]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[9][1]     ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[17][7]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[18][0]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[25][7]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[25][1]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[33][2]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[33][0]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|am[41][4]    ;
-; 5:1                ; 16 bits   ; 48 LEs        ; 0 LEs                ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|bm[41][2]    ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[0][1]     ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[6][3]     ;
-; 6:1                ; 32 bits   ; 128 LEs       ; 64 LEs               ; 64 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[191]               ;
-; 6:1                ; 16 bits   ; 64 LEs        ; 48 LEs               ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[156]               ;
-; 6:1                ; 144 bits  ; 576 LEs       ; 432 LEs              ; 144 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|result[35]                ;
-; 7:1                ; 64 bits   ; 256 LEs       ; 128 LEs              ; 128 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[25]    ;
-; 7:1                ; 32 bits   ; 128 LEs       ; 64 LEs               ; 64 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[67]    ;
-; 7:1                ; 16 bits   ; 64 LEs        ; 48 LEs               ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[104]   ;
-; 7:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[117]   ;
-; 7:1                ; 8 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|quo[122]   ;
-; 11:1               ; 8 bits    ; 56 LEs        ; 48 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[6][5]     ;
-; 12:1               ; 8 bits    ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|vb[2][1]     ;
-; 17:1               ; 29 bits   ; 319 LEs       ; 232 LEs              ; 87 LEs                 ; Yes        ; |jtag_alu_top|shift_reg[18]                             ;
-; 17:1               ; 3 bits    ; 33 LEs        ; 24 LEs               ; 9 LEs                  ; Yes        ; |jtag_alu_top|shift_reg[0]                              ;
-; 18:1               ; 32 bits   ; 384 LEs       ; 288 LEs              ; 96 LEs                 ; Yes        ; |jtag_alu_top|shift_reg[37]                             ;
-; 29:1               ; 8 bits    ; 152 LEs       ; 136 LEs              ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|va[3][4]     ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|div_unit:u_div|ShiftLeft0 ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|m[2]       ;
-; 3:1                ; 16 bits   ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux37        ;
+; 3:1                ; 64 bits   ; 128 LEs       ; 64 LEs               ; 64 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[241]               ;
+; 3:1                ; 128 bits  ; 256 LEs       ; 128 LEs              ; 128 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|acc[98]    ;
+; 3:1                ; 128 bits  ; 256 LEs       ; 128 LEs              ; 128 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|mb[40]     ;
+; 6:1                ; 24 bits   ; 96 LEs        ; 48 LEs               ; 48 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[177]               ;
+; 7:1                ; 8 bits    ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[161]               ;
+; 7:1                ; 16 bits   ; 64 LEs        ; 32 LEs               ; 32 LEs                 ; Yes        ; |jtag_alu_top|alu_core:u_core|result[147]               ;
+; 7:1                ; 8 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; Yes        ; |jtag_alu_top|alu_core:u_core|result[143]               ;
+; 8:1                ; 136 bits  ; 680 LEs       ; 544 LEs              ; 136 LEs                ; Yes        ; |jtag_alu_top|alu_core:u_core|result[60]                ;
+; 130:1              ; 32 bits   ; 2752 LEs      ; 320 LEs              ; 2432 LEs               ; Yes        ; |jtag_alu_top|shift_reg[45]                             ;
+; 130:1              ; 30 bits   ; 2580 LEs      ; 240 LEs              ; 2340 LEs               ; Yes        ; |jtag_alu_top|shift_reg[29]                             ;
+; 130:1              ; 2 bits    ; 172 LEs       ; 20 LEs               ; 152 LEs                ; Yes        ; |jtag_alu_top|shift_reg[0]                              ;
+; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|ShiftLeft0 ;
 ; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|ShiftLeft1 ;
 ; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mul_unit:u_mul|ShiftLeft1 ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux35        ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux103       ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux35        ;
-; 5:1                ; 8 bits    ; 24 LEs        ; 24 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux34        ;
-; 5:1                ; 8 bits    ; 24 LEs        ; 24 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux36        ;
-; 7:1                ; 24 bits   ; 96 LEs        ; 96 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux33        ;
-; 14:1               ; 8 bits    ; 72 LEs        ; 72 LEs               ; 0 LEs                  ; No         ; |jtag_alu_top|alu_core:u_core|mm_unit:u_mm|Mux38        ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------+
 
 
@@ -1100,86 +354,6 @@ Note: In order to hide this table in the UI and the text report file, please set
 +------+-------+----------+--------------------------------+
 ; n[0] ; Input ; Info     ; Stuck at VCC                   ;
 +------+-------+----------+--------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g2[3].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; y[14..0]    ; Input ; Info     ; Stuck at GND                             ;
-; y[143]      ; Input ; Info     ; Stuck at GND                             ;
-; z[143..128] ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[4].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..140] ; Input ; Info     ; Stuck at GND                             ;
-; x[11..0]    ; Input ; Info     ; Stuck at GND                             ;
-; y[143..141] ; Input ; Info     ; Stuck at GND                             ;
-; y[12..0]    ; Input ; Info     ; Stuck at GND                             ;
-; z[143..142] ; Input ; Info     ; Stuck at GND                             ;
-; z[13..0]    ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[3].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..137] ; Input ; Info     ; Stuck at GND                             ;
-; x[8..0]     ; Input ; Info     ; Stuck at GND                             ;
-; y[143..138] ; Input ; Info     ; Stuck at GND                             ;
-; y[9..0]     ; Input ; Info     ; Stuck at GND                             ;
-; z[143..139] ; Input ; Info     ; Stuck at GND                             ;
-; z[10..0]    ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[2].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..134] ; Input ; Info     ; Stuck at GND                             ;
-; x[5..0]     ; Input ; Info     ; Stuck at GND                             ;
-; y[143..135] ; Input ; Info     ; Stuck at GND                             ;
-; y[6..0]     ; Input ; Info     ; Stuck at GND                             ;
-; z[143..136] ; Input ; Info     ; Stuck at GND                             ;
-; z[7..0]     ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[1].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..131] ; Input ; Info     ; Stuck at GND                             ;
-; x[2..0]     ; Input ; Info     ; Stuck at GND                             ;
-; y[143..132] ; Input ; Info     ; Stuck at GND                             ;
-; y[3..0]     ; Input ; Info     ; Stuck at GND                             ;
-; z[143..133] ; Input ; Info     ; Stuck at GND                             ;
-; z[4..0]     ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
-
-
-+---------------------------------------------------------------------------+
-; Port Connectivity Checks: "alu_core:u_core|mul_unit:u_mul|csa144:g1[0].u" ;
-+-------------+-------+----------+------------------------------------------+
-; Port        ; Type  ; Severity ; Details                                  ;
-+-------------+-------+----------+------------------------------------------+
-; x[143..128] ; Input ; Info     ; Stuck at GND                             ;
-; y[143..129] ; Input ; Info     ; Stuck at GND                             ;
-; y[0]        ; Input ; Info     ; Stuck at GND                             ;
-; z[143..130] ; Input ; Info     ; Stuck at GND                             ;
-; z[1..0]     ; Input ; Info     ; Stuck at GND                             ;
-+-------------+-------+----------+------------------------------------------+
 
 
 +---------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -1227,27 +401,27 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
 ; boundary_port         ; 40                          ;
-; cycloneiii_ff         ; 3350                        ;
-;     ENA               ; 2746                        ;
-;     ENA SCLR          ; 15                          ;
-;     ENA SCLR SLD      ; 127                         ;
-;     ENA SLD           ; 446                         ;
-;     SCLR              ; 5                           ;
-;     SCLR SLD          ; 4                           ;
-;     plain             ; 7                           ;
-; cycloneiii_lcell_comb ; 10397                       ;
-;     arith             ; 979                         ;
-;         2 data inputs ; 78                          ;
-;         3 data inputs ; 901                         ;
-;     normal            ; 9418                        ;
-;         0 data inputs ; 38                          ;
-;         1 data inputs ; 25                          ;
-;         2 data inputs ; 1836                        ;
-;         3 data inputs ; 1588                        ;
-;         4 data inputs ; 5931                        ;
+; cycloneiii_ff         ; 1114                        ;
+;     ENA               ; 584                         ;
+;     ENA SCLR          ; 81                          ;
+;     ENA SCLR SLD      ; 152                         ;
+;     ENA SLD           ; 288                         ;
+;     SCLR              ; 1                           ;
+;     SCLR SLD          ; 3                           ;
+;     plain             ; 5                           ;
+; cycloneiii_lcell_comb ; 1452                        ;
+;     arith             ; 172                         ;
+;         2 data inputs ; 37                          ;
+;         3 data inputs ; 135                         ;
+;     normal            ; 1280                        ;
+;         0 data inputs ; 2                           ;
+;         1 data inputs ; 3                           ;
+;         2 data inputs ; 228                         ;
+;         3 data inputs ; 225                         ;
+;         4 data inputs ; 822                         ;
 ;                       ;                             ;
-; Max LUT depth         ; 29.70                       ;
-; Average LUT depth     ; 10.22                       ;
+; Max LUT depth         ; 14.80                       ;
+; Average LUT depth     ; 4.28                        ;
 +-----------------------+-----------------------------+
 
 
@@ -1256,7 +430,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:12     ;
+; Top            ; 00:00:01     ;
 +----------------+--------------+
 
 
@@ -1266,22 +440,19 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
-    Info: Processing started: Fri Dec 25 03:36:37 2026
+    Info: Processing started: Fri Dec 25 04:01:25 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off jtag_alu -c jtag_alu
 Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
 Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/jtag_alu_top.sv
     Info (12023): Found entity 1: jtag_alu_top File: E:/fpga_alu/rtl/jtag_alu_top.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/alu_core.sv
     Info (12023): Found entity 1: alu_core File: E:/fpga_alu/rtl/alu_core.sv Line: 1
-Info (12021): Found 2 design units, including 2 entities, in source file /fpga_alu/rtl/mul_csa16.sv
-    Info (12023): Found entity 1: csa144 File: E:/fpga_alu/rtl/mul_csa16.sv Line: 1
-    Info (12023): Found entity 2: mul_unit File: E:/fpga_alu/rtl/mul_csa16.sv Line: 6
-Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/div_radix4.sv
-    Info (12023): Found entity 1: div_unit File: E:/fpga_alu/rtl/div_radix4.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/mm_vector.sv
-    Info (12023): Found entity 1: mm_unit File: E:/fpga_alu/rtl/mm_vector.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/umul8.sv
-    Info (12023): Found entity 1: umul8 File: E:/fpga_alu/rtl/umul8.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/mul_shiftadd.sv
+    Info (12023): Found entity 1: mul_unit File: E:/fpga_alu/rtl/mul_shiftadd.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/div_stub.sv
+    Info (12023): Found entity 1: div_unit File: E:/fpga_alu/rtl/div_stub.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga_alu/rtl/mm_stub.sv
+    Info (12023): Found entity 1: mm_unit File: E:/fpga_alu/rtl/mm_stub.sv Line: 1
 Info (12127): Elaborating entity "jtag_alu_top" for the top level hierarchy
 Info (12128): Elaborating entity "sld_virtual_jtag" for hierarchy "sld_virtual_jtag:u_vjtag" File: E:/fpga_alu/rtl/jtag_alu_top.sv Line: 22
 Info (12130): Elaborated megafunction instantiation "sld_virtual_jtag:u_vjtag" File: E:/fpga_alu/rtl/jtag_alu_top.sv Line: 22
@@ -1297,14 +468,10 @@ Info (12128): Elaborating entity "sld_jtag_endpoint_adapter" for hierarchy "sld_
 Info (12128): Elaborating entity "sld_jtag_endpoint_adapter_impl" for hierarchy "sld_virtual_jtag:u_vjtag|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst|sld_jtag_endpoint_adapter:jtag_signal_adapter|sld_jtag_endpoint_adapter_impl:sld_jtag_endpoint_adapter_impl_inst" File: e:/quartus_23/quartus/libraries/megafunctions/sld_jtag_endpoint_adapter.vhd Line: 232
 Info (12128): Elaborating entity "alu_core" for hierarchy "alu_core:u_core" File: E:/fpga_alu/rtl/jtag_alu_top.sv Line: 57
 Info (12128): Elaborating entity "mul_unit" for hierarchy "alu_core:u_core|mul_unit:u_mul" File: E:/fpga_alu/rtl/alu_core.sv Line: 54
-Info (12128): Elaborating entity "csa144" for hierarchy "alu_core:u_core|mul_unit:u_mul|csa144:g1[0].u" File: E:/fpga_alu/rtl/mul_csa16.sv Line: 33
 Info (12128): Elaborating entity "div_unit" for hierarchy "alu_core:u_core|div_unit:u_div" File: E:/fpga_alu/rtl/alu_core.sv Line: 61
 Info (12128): Elaborating entity "mm_unit" for hierarchy "alu_core:u_core|mm_unit:u_mm" File: E:/fpga_alu/rtl/alu_core.sv Line: 69
-Warning (10230): Verilog HDL assignment warning at mm_vector.sv(19): truncated value with size 32 to match size of target (7) File: E:/fpga_alu/rtl/mm_vector.sv Line: 19
-Warning (10027): Verilog HDL or VHDL warning at the mm_vector.sv(63): index expression is not wide enough to address all of the elements in the array File: E:/fpga_alu/rtl/mm_vector.sv Line: 63
-Info (12128): Elaborating entity "umul8" for hierarchy "alu_core:u_core|mm_unit:u_mm|umul8:g_vec[0].u" File: E:/fpga_alu/rtl/mm_vector.sv Line: 41
 Info (11170): Starting IP generation for the debug fabric: alt_sld_fab.
-Info (11172): 2026.12.25.03:36:48 Progress: Loading slde789d124/alt_sld_fab_wrapper_hw.tcl
+Info (11172): 2026.12.25.04:01:34 Progress: Loading slde789d124/alt_sld_fab_wrapper_hw.tcl
 Info (11172): Alt_sld_fab.alt_sld_fab: SLD fabric agents which did not specify prefer_host were connected to JTAG
 Info (11172): Alt_sld_fab: Generating alt_sld_fab "alt_sld_fab" for QUARTUS_SYNTH
 Info (11172): Alt_sld_fab: "alt_sld_fab" instantiated alt_sld_fab "alt_sld_fab"
@@ -1327,27 +494,18 @@ Info (12021): Found 2 design units, including 1 entities, in source file db/ip/s
     Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_sldfabric File: E:/fpga_alu/quartus/db/ip/slde789d124/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd Line: 11
 Info (12021): Found 1 design units, including 1 entities, in source file db/ip/slde789d124/submodules/alt_sld_fab_alt_sld_fab_splitter.sv
     Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_splitter File: E:/fpga_alu/quartus/db/ip/slde789d124/submodules/alt_sld_fab_alt_sld_fab_splitter.sv Line: 3
-Info (276014): Found 1 instances of uninferred RAM logic
-    Info (276006): RAM logic "alu_core:u_core|mm_unit:u_mm|cm" is uninferred due to "logic" being set as ramstyle synthesis attribute File: E:/fpga_alu/rtl/mm_vector.sv Line: 13
 Warning (12241): 1 hierarchies have connectivity warnings - see the Connectivity Checks report folder
 Info (286031): Timing-Driven Synthesis is running on partition "Top"
-Info (144001): Generated suppressed messages file E:/fpga_alu/quartus/output_files/jtag_alu.map.smsg
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 13027 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 1968 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 4 input pins
     Info (21059): Implemented 1 output pins
-    Info (21061): Implemented 13021 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 3 warnings
-    Info: Peak virtual memory: 5001 megabytes
-    Info: Processing ended: Fri Dec 25 03:37:10 2026
-    Info: Elapsed time: 00:00:33
-    Info: Total CPU time (on all processors): 00:00:22
-
-
-+------------------------------------------+
-; Analysis & Synthesis Suppressed Messages ;
-+------------------------------------------+
-The suppressed messages can be found in E:/fpga_alu/quartus/output_files/jtag_alu.map.smsg.
+    Info (21061): Implemented 1962 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4866 megabytes
+    Info: Processing ended: Fri Dec 25 04:01:43 2026
+    Info: Elapsed time: 00:00:18
+    Info: Total CPU time (on all processors): 00:00:12
 
 
