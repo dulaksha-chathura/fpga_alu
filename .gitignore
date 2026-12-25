@@ -7,3 +7,8 @@ quartus/output_files/*
 !quartus/output_files/*.sta.summary
 __pycache__/
 *.pyc
+
+sim/work/
+sim/wave.do
+transcript
+vsim.wlf
